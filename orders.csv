@@ -1,0 +1,206 @@
+order_id,date,customer_id,city,category,product,quantity,unit_price,payment
+1000,2025-03-29,30,MUMBAI,Grocery,Olive Oil,4.0,9,UPI
+1001,2025-01-30,13,Pune,Books,Novel,5.0,10,UPI
+1002,2025-03-17,9,Delhi,Grocery,Olive Oil,5.0,9,Cash
+1003,2025-03-26,25,Delhi,Electronics,Phone Case,4.0,15,Cash
+1004,2025-02-23,14,Bangalore,Clothing,T-Shirt,1.0,20,Cash
+1005,2025-01-14,25,Bangalore,Books,Novel,2.0,10,UPI
+1006,2025-01-27,5,Pune,Electronics,Headphones,3.0,80,Card
+1007,2025-02-16,15, bangalore ,Grocery,Rice 5kg,1.0,12,Cash
+1008,2025-01-26,25,Mumbai,Grocery,Coffee,3.0,7,Cash
+1009,2025-01-09,24,PUNE,Clothing,Jeans,1.0,45,UPI
+1010,2025-01-16,21,Delhi,Clothing,Jeans,3.0,45,UPI
+1011,2025-03-28,14,Mumbai,Clothing,T-Shirt,1.0,20,Card
+1012,2025-02-04,25,Delhi,Clothing,T-Shirt,2.0,20,UPI
+1013,2025-02-21,12,Mumbai,Clothing,Jacket,2.0,90,
+1014,2025-02-09,20, mumbai ,Clothing,Jeans,5.0,45,Cash
+1015,2025-03-14,17,Mumbai,Grocery,Coffee,3.0,7,UPI
+1016,2025-01-10,10,Mumbai,Books,Novel,3.0,10,Card
+1017,2025-01-26,7,Delhi,Grocery,Coffee,5.0,7,Card
+1018,2025-02-22,16,MUMBAI,Grocery,Rice 5kg,1.0,12,UPI
+1019,2025-03-14,10,Bangalore,Books,Python Book,2.0,35,UPI
+1020,2025-02-11,16,Mumbai,Electronics,Phone Case,3.0,15,Cash
+1021,2025-03-05,22, pune ,Electronics,Phone Case,5.0,15,Cash
+1022,2025-03-14,25,Delhi,Grocery,Coffee,4.0,7,UPI
+1023,2025-02-27,24,Mumbai,Electronics,Headphones,4.0,80,Card
+1024,2025-03-15,16,Bangalore,Electronics,Headphones,2.0,80,Cash
+1025,2025-03-27,2,Pune,Clothing,T-Shirt,5.0,20,UPI
+1026,2025-01-20,6,Delhi,Clothing,T-Shirt,1.0,20,Cash
+1027,2025-02-09,22,PUNE,Books,Novel,3.0,10,Cash
+1028,2025-01-21,18, bangalore ,Grocery,Rice 5kg,2.0,12,Card
+1029,2025-02-07,25,Mumbai,Clothing,Jacket,1.0,90,UPI
+1030,2025-01-01,15,Delhi,Clothing,T-Shirt,1.0,20,UPI
+1031,2025-03-04,14,Bangalore,Electronics,Headphones,,80,Card
+1032,2025-01-22,8,Mumbai,Electronics,Phone Case,5.0,15,Cash
+1033,2025-03-17,2,Bangalore,Electronics,Charger,2.0,25,UPI
+1034,2025-03-06,5,Mumbai,Grocery,Olive Oil,1.0,9,Cash
+1035,2025-01-31,21, mumbai ,Electronics,Charger,1.0,25,UPI
+1036,2025-02-10,18,BANGALORE,Clothing,T-Shirt,1.0,20,UPI
+1037,2025-03-02,8,Delhi,Electronics,Headphones,4.0,80,Cash
+1038,2025-02-07,11,Delhi,Grocery,Coffee,1.0,7,Card
+1039,2025-01-19,20,Bangalore,Electronics,Charger,4.0,25,UPI
+1040,2025-01-04,12,Bangalore,Clothing,Jacket,4.0,90,Card
+1041,2025-02-19,12,Bangalore,Books,Novel,2.0,10,Card
+1042,2025-02-17,9, delhi ,Clothing,Jeans,2.0,45,
+1043,2025-03-11,20,Delhi,Grocery,Rice 5kg,2.0,12,Cash
+1044,2025-01-12,27,Mumbai,Grocery,Olive Oil,4.0,9,Cash
+1045,2025-01-06,8,PUNE,Grocery,Olive Oil,5.0,9,Cash
+1046,2025-03-08,9,Bangalore,Electronics,Phone Case,4.0,15,UPI
+1047,2025-03-07,15,Bangalore,Clothing,Jeans,2.0,45,Card
+1048,2025-03-13,6,Mumbai,Clothing,T-Shirt,4.0,20,UPI
+1049,2025-01-02,16, bangalore ,Books,Novel,4.0,10,Card
+1050,2025-02-28,27,Mumbai,Clothing,Jacket,3.0,90,Cash
+1051,2025-03-28,19,Delhi,Grocery,Rice 5kg,1.0,12,Card
+1052,2025-03-10,5,Mumbai,Electronics,Phone Case,2.0,15,
+1053,2025-02-12,7,Delhi,Clothing,Jeans,5.0,45,Cash
+1054,2025-02-12,3,PUNE,Clothing,T-Shirt,3.0,20,Card
+1055,2025-02-06,29,Bangalore,Electronics,Phone Case,1.0,15,Cash
+1056,2025-01-05,11, delhi ,Grocery,Coffee,5.0,7,Cash
+1057,2025-03-06,9,Delhi,Clothing,Jacket,3.0,90,Card
+1058,2025-02-18,26,Delhi,Books,Novel,2.0,10,UPI
+1059,2025-02-17,10,Delhi,Grocery,Coffee,1.0,7,Card
+1060,2025-03-25,7,Pune,Grocery,Olive Oil,3.0,9,
+1061,2025-03-07,8,Pune,Grocery,Rice 5kg,3.0,12,Card
+1062,2025-03-28,12,Bangalore,Grocery,Rice 5kg,1.0,12,UPI
+1063,2025-01-08,3,MUMBAI,Electronics,Charger,5.0,25,UPI
+1064,2025-03-27,20,Bangalore,Clothing,T-Shirt,3.0,20,UPI
+1065,2025-02-20,13,Bangalore,Electronics,Charger,1.0,25,Cash
+1066,2025-02-06,30,Bangalore,Clothing,Jeans,1.0,45,Cash
+1067,2025-02-20,24,Delhi,Electronics,Charger,2.0,25,Card
+1068,2025-01-04,12,Mumbai,Books,Python Book,4.0,35,Cash
+1069,2025-03-25,22,Bangalore,Electronics,Headphones,4.0,80,Card
+1070,2025-02-26,25, bangalore ,Grocery,Olive Oil,5.0,9,Card
+1071,2025-01-04,6,Delhi,Clothing,T-Shirt,4.0,20,UPI
+1072,2025-03-24,5,BANGALORE,Books,Python Book,5.0,35,Cash
+1073,2025-02-10,5,Bangalore,Grocery,Olive Oil,2.0,9,UPI
+1074,2025-01-11,2,Delhi,Electronics,Phone Case,3.0,15,UPI
+1075,2025-02-26,10,Delhi,Grocery,Rice 5kg,4.0,12,Cash
+1076,2025-01-07,24,Mumbai,Books,Python Book,2.0,35,UPI
+1077,2025-02-19,24, mumbai ,Books,Novel,3.0,10,UPI
+1078,2025-03-10,12,Delhi,Grocery,Olive Oil,4.0,9,Cash
+1079,2025-01-07,15,Delhi,Electronics,Charger,5.0,25,Card
+1080,2025-03-13,24,Delhi,Electronics,Charger,5.0,25,Cash
+1081,2025-02-23,28,MUMBAI,Books,Python Book,2.0,35,UPI
+1082,2025-01-30,9,Mumbai,Grocery,Rice 5kg,4.0,12,UPI
+1083,2025-01-20,20,Mumbai,Electronics,Headphones,4.0,80,Cash
+1084,2025-01-02,18, mumbai ,Books,Novel,5.0,10,Cash
+1085,2025-01-18,19,Pune,Grocery,Olive Oil,4.0,9,Cash
+1086,2025-01-26,25,Delhi,Grocery,Coffee,2.0,7,Cash
+1087,2025-03-21,24,Mumbai,Clothing,Jeans,4.0,45,Card
+1088,2025-02-16,12,Pune,Clothing,Jeans,1.0,45,UPI
+1089,2025-01-18,23,Delhi,Electronics,Headphones,2.0,80,Cash
+1090,2025-03-08,2,BANGALORE,Electronics,Phone Case,3.0,15,
+1091,2025-02-10,11, bangalore ,Books,Python Book,4.0,35,Card
+1092,2025-03-17,7,Mumbai,Clothing,Jacket,1.0,90,Cash
+1093,2025-03-09,8,Bangalore,Clothing,T-Shirt,4.0,20,Cash
+1094,2025-03-25,28,Mumbai,Clothing,T-Shirt,1.0,20,Card
+1095,2025-03-05,14,Bangalore,Grocery,Olive Oil,2.0,9,
+1096,2025-01-10,3,Pune,Electronics,Charger,1.0,25,UPI
+1097,2025-02-19,15,Delhi,Clothing,Jacket,1.0,90,Cash
+1098,2025-02-08,3, delhi ,Electronics,Phone Case,2.0,15,UPI
+1099,2025-03-14,5,MUMBAI,Electronics,Phone Case,5.0,15,Card
+1100,2025-01-14,12,Pune,Books,Python Book,3.0,35,UPI
+1101,2025-02-11,14,Delhi,Grocery,Olive Oil,4.0,9,UPI
+1102,2025-03-16,7,Pune,Clothing,Jeans,2.0,45,UPI
+1103,2025-02-25,20,Delhi,Clothing,Jeans,2.0,45,UPI
+1104,2025-01-04,15,Mumbai,Books,Python Book,5.0,35,Card
+1105,2025-03-15,5, delhi ,Clothing,T-Shirt,4.0,20,UPI
+1106,2025-02-03,25,Bangalore,Grocery,Coffee,3.0,7,UPI
+1107,2025-03-03,5,Pune,Grocery,Rice 5kg,2.0,12,Card
+1108,2025-02-28,11,BANGALORE,Clothing,T-Shirt,5.0,20,UPI
+1109,2025-02-27,6,Delhi,Clothing,T-Shirt,3.0,20,Card
+1110,2025-02-07,29,Delhi,Grocery,Coffee,1.0,7,Card
+1111,2025-02-06,9,Delhi,Books,Python Book,5.0,35,Card
+1112,2025-01-10,27, pune ,Electronics,Phone Case,3.0,15,Cash
+1113,2025-02-20,29,Bangalore,Books,Python Book,3.0,35,Card
+1114,2025-01-27,7,Pune,Electronics,Phone Case,2.0,15,Cash
+1115,2025-02-05,1,Mumbai,Grocery,Coffee,2.0,7,Card
+1116,2025-01-16,1,Bangalore,Grocery,Coffee,4.0,7,Cash
+1117,2025-03-08,6,DELHI,Electronics,Phone Case,2.0,15,Card
+1118,2025-03-25,13,Delhi,Clothing,Jacket,,90,UPI
+1119,2025-02-04,5, pune ,Grocery,Rice 5kg,1.0,12,UPI
+1120,2025-02-08,29,Bangalore,Electronics,Headphones,,80,Card
+1121,2025-02-11,15,Mumbai,Grocery,Rice 5kg,2.0,12,UPI
+1122,2025-01-07,26,Mumbai,Grocery,Rice 5kg,4.0,12,UPI
+1123,2025-03-09,1,Pune,Clothing,Jacket,2.0,90,UPI
+1124,2025-03-21,4,Bangalore,Grocery,Coffee,1.0,7,Cash
+1125,2025-02-15,14,Mumbai,Electronics,Headphones,1.0,80,Card
+1126,2025-01-06,5,BANGALORE,Electronics,Phone Case,4.0,15,UPI
+1127,2025-01-31,5,Pune,Clothing,T-Shirt,1.0,20,Card
+1128,2025-01-15,1,Pune,Electronics,Charger,4.0,25,Card
+1129,2025-03-16,9,Pune,Clothing,T-Shirt,3.0,20,Card
+1130,2025-03-14,23,Mumbai,Books,Novel,3.0,10,Cash
+1131,2025-02-04,24,Pune,Grocery,Rice 5kg,2.0,12,Cash
+1132,2025-02-03,16,Bangalore,Clothing,Jacket,2.0,90,Cash
+1133,2025-03-18,6, mumbai ,Clothing,Jacket,4.0,90,Card
+1134,2025-01-08,14,Bangalore,Books,Novel,5.0,10,Card
+1135,2025-03-12,19,BANGALORE,Clothing,T-Shirt,5.0,20,UPI
+1136,2025-03-28,5,Delhi,Books,Novel,4.0,10,UPI
+1137,2025-02-10,13,Bangalore,Clothing,T-Shirt,2.0,20,Cash
+1138,2025-03-09,25,Mumbai,Clothing,Jacket,1.0,90,Cash
+1139,2025-03-06,13,Delhi,Books,Novel,3.0,10,UPI
+1140,2025-03-22,15, mumbai ,Grocery,Olive Oil,3.0,9,Card
+1141,2025-01-04,25,Delhi,Grocery,Olive Oil,3.0,9,Cash
+1142,2025-03-05,21,Mumbai,Clothing,Jacket,3.0,90,UPI
+1143,2025-02-05,5,Delhi,Books,Python Book,1.0,35,Cash
+1144,2025-03-19,19,PUNE,Clothing,T-Shirt,2.0,20,UPI
+1145,2025-03-19,28,Bangalore,Books,Python Book,1.0,35,Card
+1146,2025-01-26,7,Bangalore,Electronics,Headphones,5.0,80,Card
+1147,2025-02-22,27, bangalore ,Clothing,Jacket,5.0,90,Cash
+1148,2025-02-14,18,Delhi,Clothing,Jacket,5.0,90,UPI
+1149,2025-02-20,21,Delhi,Books,Python Book,3.0,35,Card
+1150,2025-03-16,10,Pune,Clothing,T-Shirt,5.0,20,UPI
+1151,2025-03-01,2,Bangalore,Grocery,Coffee,5.0,7,Card
+1152,2025-03-10,1,Bangalore,Grocery,Olive Oil,2.0,9,Cash
+1153,2025-03-02,20,DELHI,Grocery,Rice 5kg,1.0,12,UPI
+1154,2025-01-23,30, pune ,Grocery,Olive Oil,5.0,9,Card
+1155,2025-02-22,19,Pune,Books,Novel,3.0,10,UPI
+1156,2025-02-04,11,Mumbai,Clothing,T-Shirt,3.0,20,Cash
+1157,2025-02-07,24,Mumbai,Clothing,Jacket,5.0,90,Cash
+1158,2025-01-11,29,Pune,Electronics,Phone Case,5.0,15,Cash
+1159,2025-01-17,7,Bangalore,Electronics,Charger,5.0,25,Card
+1160,2025-01-31,4,Bangalore,Electronics,Charger,1.0,25,UPI
+1161,2025-01-27,29, delhi ,Books,Novel,1.0,10,Cash
+1162,2025-02-27,2,BANGALORE,Grocery,Olive Oil,,9,Cash
+1163,2025-01-27,27,Mumbai,Electronics,Phone Case,3.0,15,UPI
+1164,2025-01-23,5,Mumbai,Grocery,Coffee,2.0,7,Cash
+1165,2025-02-08,4,Pune,Clothing,T-Shirt,2.0,20,Card
+1166,2025-02-21,9,Bangalore,Grocery,Rice 5kg,3.0,12,UPI
+1167,2025-03-31,10,Delhi,Grocery,Olive Oil,4.0,9,Cash
+1168,2025-02-15,10, pune ,Clothing,Jacket,4.0,90,Card
+1169,2025-02-01,1,Delhi,Books,Novel,1.0,10,Cash
+1170,2025-01-29,26,Bangalore,Clothing,Jacket,2.0,90,Card
+1171,2025-02-10,25,MUMBAI,Grocery,Rice 5kg,2.0,12,Card
+1172,2025-03-25,21,Bangalore,Grocery,Rice 5kg,2.0,12,
+1173,2025-02-03,28,Bangalore,Electronics,Headphones,5.0,80,Cash
+1174,2025-01-23,29,Delhi,Electronics,Charger,3.0,25,Cash
+1175,2025-02-22,30, bangalore ,Clothing,Jeans,3.0,45,Card
+1176,2025-03-11,12,Bangalore,Grocery,Rice 5kg,5.0,12,Cash
+1177,2025-03-27,19,Bangalore,Grocery,Coffee,3.0,7,Card
+1178,2025-01-26,23,Bangalore,Grocery,Olive Oil,4.0,9,Cash
+1179,2025-03-22,20,Bangalore,Electronics,Charger,5.0,25,Card
+1180,2025-03-18,24,BANGALORE,Books,Novel,5.0,10,Card
+1181,2025-02-03,21,Pune,Grocery,Rice 5kg,2.0,12,Cash
+1182,2025-01-31,12, mumbai ,Books,Novel,,10,Cash
+1183,2025-01-25,18,Bangalore,Clothing,T-Shirt,1.0,20,Card
+1184,2025-01-29,6,Pune,Books,Python Book,4.0,35,UPI
+1185,2025-03-21,29,Pune,Electronics,Charger,2.0,25,Cash
+1186,2025-01-28,27,Bangalore,Electronics,Phone Case,1.0,15,UPI
+1187,2025-02-14,19,Pune,Electronics,Phone Case,1.0,15,UPI
+1188,2025-03-26,24,Mumbai,Clothing,T-Shirt,1.0,20,Cash
+1189,2025-03-03,11,MUMBAI,Electronics,Charger,1.0,25,Card
+1190,2025-01-12,12,Mumbai,Electronics,Phone Case,1.0,15,UPI
+1191,2025-01-07,16,Delhi,Grocery,Coffee,3.0,7,UPI
+1192,2025-01-21,8,Delhi,Electronics,Phone Case,2.0,15,Cash
+1193,2025-03-19,1,Bangalore,Grocery,Coffee,5.0,7,
+1194,2025-01-21,12,Bangalore,Electronics,Charger,3.0,25,Cash
+1195,2025-01-29,22,Delhi,Grocery,Coffee,,7,UPI
+1196,2025-02-18,8, mumbai ,Electronics,Headphones,3.0,80,UPI
+1197,2025-02-14,21,Bangalore,Clothing,Jacket,4.0,90,Cash
+1198,2025-01-07,18,BANGALORE,Books,Novel,4.0,10,Cash
+1199,2025-01-18,13,Pune,Clothing,Jeans,2.0,45,Cash
+1003,2025-03-26,25,Delhi,Electronics,Phone Case,4.0,15,Cash
+1050,2025-02-28,27,Mumbai,Clothing,Jacket,3.0,90,Cash
+1077,2025-02-19,24, mumbai ,Books,Novel,3.0,10,UPI
+1120,2025-02-08,29,Bangalore,Electronics,Headphones,,80,Card
+1150,2025-03-16,10,Pune,Clothing,T-Shirt,5.0,20,UPI
